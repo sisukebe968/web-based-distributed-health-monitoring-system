@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Health Monitoring</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .blog-post { margin-bottom: 30px; padding: 15px; border-bottom: 1px solid #ccc; }
+        .read-more-content { display: none; margin-top: 10px; }
+        .read-more-btn { color: blue; cursor: pointer; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Health Monitor</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="patient/login.html">Login</a>
+        <a href="patient/register.html">Register</a>
+    </nav>
+</header>
+
+<main class="page-section blog-section">
+    <h1>Our Blog</h1>
+    <p>Stay updated with the latest health monitoring articles, tips, and system updates.</p>
+
+    <!-- Blog Post 1 -->
+    <article class="blog-post">
+        <h2>How to Monitor Your Blood Pressure at Home</h2>
+        <p class="date">Published: Dec 3, 2025</p>
+        <p>Learn how to properly track your blood pressure using our distributed health monitoring system.</p>
+        <span class="read-more-btn" onclick="toggleContent(this)">Read More</span>
+        <div class="read-more-content">
+            <p>History: Blood pressure monitoring has been crucial for preventing heart diseases. Traditionally, patients visited clinics to measure BP, but modern distributed systems allow continuous monitoring from home using smart devices, helping both doctors and patients track health trends over time.</p>
+        </div>
+    </article>
+
+    <!-- Blog Post 2 -->
+    <article class="blog-post">
+        <h2>New Feature: Real-Time Heart Rate Alerts</h2>
+        <p class="date">Published: Nov 28, 2025</p>
+        <p>Our system now provides real-time alerts to help doctors and patients monitor heart health more effectively.</p>
+        <span class="read-more-btn" onclick="toggleContent(this)">Read More</span>
+        <div class="read-more-content">
+            <p>History: Heart rate monitoring has evolved from manual pulse checking to wearable devices. With distributed health systems, heart rate can now be tracked in real-time, allowing early detection of irregularities and faster medical response.</p>
+        </div>
+    </article>
+</main>
+
+<footer class="footer">
+    <p>© 2025 Distributed Health Monitoring System</p>
+</footer>
+
+<script>
+    function toggleContent(button) {
+        const content = button.nextElementSibling;
+        if (content.style.display === "none" || content.style.display === "") {
+            content.style.display = "block";
+            button.textContent = "Read Less";
+        } else {
+            content.style.display = "none";
+            button.textContent = "Read More";
+        }
+    }
+</script>
+
+</body>
+</html>

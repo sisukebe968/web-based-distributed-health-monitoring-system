@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patient Details</title>
+
+<link rel="stylesheet" href="../assets/css/admin-style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h1><i class="fas fa-user"></i> Patient Details</h1>
+</header>
+
+<nav>
+    <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+    <a href="patient-list.html"><i class="fas fa-users"></i> Patients</a>
+    <a href="reports.html"><i class="fas fa-file-medical"></i> Reports</a>
+    <a href="../index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+</nav>
+
+<div class="dashboard">
+    <h2>John Smith – Full Medical Details</h2>
+
+    <div class="alert alert-warning">High heart rate detected!</div>
+
+    <table>
+        <tr><th>Age</th><td>45</td></tr>
+        <tr><th>Gender</th><td>Male</td></tr>
+        <tr><th>Condition</th><td>Heart Issue</td></tr>
+        <tr><th>Last Update</th><td>2025-11-25</td></tr>
+    </table>
+
+    <h3 style="margin-top:25px;">Health Metrics</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Heart Rate</th> 
+                <th>Oxygen Level</th> 
+                <th>BP</th> 
+            </tr> 
+        </thead> 
+ 
+        <tbody> 
+            <tr> 
+                <td>12:00</td> 
+                <td>120 bpm</td>
+                <td>92%</td>
+                <td>150/90</td>
+            </tr>
+
+            <tr>
+                <td>11:30</td>
+                <td>110 bpm</td>
+                <td>94%</td>
+                <td>145/88</td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 Health System. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

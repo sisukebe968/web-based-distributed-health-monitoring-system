@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Logs</title>
+    <link rel="stylesheet" href="../assets/css/admin-style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body>
+
+    <header>
+        <h1>Admin Panel - System Logs</h1>
+    </header>
+
+    <nav>
+        <a href="manage-users.html">Users</a>
+        <a href="system-logs.html">System Logs</a>
+        <a href="system-status.html">System Status</a>
+        <a href="../index.html">Logout</a>
+    </nav>
+
+    <div class="dashboard">
+        <h2>System Logs</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>User</th>
+                    <th>Action</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025-11-25 12:05</td>
+                    <td>Admin</td>
+                    <td>Deleted User ID 5</td>
+                    <td><span class="badge badge-danger">Failed</span></td>
+                </tr>
+                <tr>
+                    <td>2025-11-25 11:50</td>
+                    <td>Dr. Alice</td>
+                    <td>Updated Patient Record</td>
+                    <td><span class="badge badge-success">Success</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Health Monitor. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

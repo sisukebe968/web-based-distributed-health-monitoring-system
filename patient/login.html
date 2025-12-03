@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patient Login</title>
+<link rel="stylesheet" href="../assets/css/admin-style.css">
+</head>
+<body>
+
+<div class="login-container">
+  <div class="login-box fade-in">
+
+    <h2>Patient Login</h2>
+
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+
+    <!-- ✅ CHANGE THIS BUTTON -->
+    <button onclick="checkLogin()">Login</button>
+
+    <div class="login-footer">
+      <a href="../index.html">← Back to Home</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ✅ SCRIPT GOES HERE: JUST BEFORE </body> -->
+<script>
+function checkLogin(){
+
+  let email = document.getElementById("email").value;
+  let pass = document.getElementById("password").value;
+
+  // DEMO: existing user
+  let savedUser = "test@gmail.com";
+  let savedPass = "12345";
+
+  if(email === savedUser && pass === savedPass){
+    alert("Login Successful!");
+    window.location.href = "dashboard.html";
+  } else {
+    alert("User not found! Please register first.");
+    window.location.href = "register.html";
+  }
+
+}
+</script>
+
+</body>
+</html>

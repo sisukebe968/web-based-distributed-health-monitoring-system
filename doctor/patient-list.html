@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patient List</title>
+
+<link rel="stylesheet" href="../assets/css/admin-style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1><i class="fas fa-users"></i> Patient List</h1>
+</header>
+
+<nav>
+    <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+    <a href="patient-list.html"><i class="fas fa-users"></i> Patients</a>
+    <a href="reports.html"><i class="fas fa-file-medical"></i> Reports</a>
+    <a href="../index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+</nav>
+
+<div class="dashboard">
+    <h2>All Patients</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Patient</th>
+                <th>Age</th>
+                <th>Condition</th>
+                <th>Status</th>
+                <th>View</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>John Smith</td>
+                <td>45</td>
+                <td>Heart Issue</td>
+                <td><span class="badge badge-warning">Critical</span></td>
+                <td><a href="patient-details.html"><button>Open</button></a></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Sarah Johnson</td>
+                <td>31</td>
+                <td>Diabetes</td>
+                <td><span class="badge badge-success">Stable</span></td>
+                <td><a href="patient-details.html"><button>Open</button></a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<footer>
+    <p>&copy; 2025 Health System. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

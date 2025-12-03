@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Status</title>
+    <link rel="stylesheet" href="../assets/css/admin-style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body>
+
+    <header>
+        <h1>Admin Panel - System Status</h1>
+    </header>
+
+    <nav>
+        <a href="manage-users.html">Users</a>
+        <a href="system-logs.html">System Logs</a>
+        <a href="system-status.html">System Status</a>
+        <a href="../index.html">Logout</a>
+    </nav>
+
+    <div class="dashboard">
+        <h2>System Status Overview</h2>
+
+        <div class="dashboard-cards">
+            <div class="card">
+                <h3>Server Uptime</h3>
+                <p>99.99%</p>
+            </div>
+            <div class="card">
+                <h3>Active Users</h3>
+                <p>157</p>
+            </div>
+            <div class="card">
+                <h3>Pending Alerts</h3>
+                <p>5</p>
+            </div>
+        </div>
+
+        <h3 style="margin-top:30px;">Recent Alerts</h3>
+        <div class="alert alert-warning">Database connection slow!</div>
+        <div class="alert alert-info">New user registered: Jane Doe</div>
+        <div class="alert alert-success">Backup completed successfully</div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Health Monitor. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
